@@ -49,3 +49,6 @@ $RECYCLE.BIN/
 .idea/
 .history/
 IlluminatedCloud/
+
+# PMD cache
+.pmdcache
